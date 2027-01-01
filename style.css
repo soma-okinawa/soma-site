@@ -112,6 +112,15 @@ footer nav a{text-decoration:none}
 .disclaimer{margin-top:26px;line-height:1.9;color:#cbd6e2}
 .copyright{margin-top:12px;color:#cbd6e2}
 .mobile-open{display:none}
+.legal{padding:72px 0 88px}
+.legal h1{font-size:clamp(28px,3vw,36px);margin-bottom:12px}
+.legal .updated{color:#5b6b7c;font-size:14px;margin-bottom:28px}
+.legal h2{font-size:22px;margin:36px 0 12px}
+.legal h2::after{margin:12px 0 0}
+.legal p,.legal li{font-size:15px;line-height:1.95}
+.legal p+p{margin-top:12px}
+.legal ul{margin-top:8px;padding-left:1.2em;list-style:disc}
+.legal a{color:#1b365d;text-underline-offset:4px}
 
 @media(max-width:1000px){
  .nav nav{display:none}
@@ -178,6 +187,8 @@ footer nav a{text-decoration:none}
  .contact .button{margin-top:26px}
  .cta{padding:56px 0}
  .cta h2{font-size:23px;letter-spacing:.02em}
+ .legal{padding:48px 0 64px}
+ .legal h2{font-size:20px}
  .footer-top{display:block}
  footer{padding-bottom:36px}
  footer nav{margin-top:22px;gap:8px 20px}

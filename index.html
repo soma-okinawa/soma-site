@@ -57,7 +57,7 @@
           <div class="wrap">
             <p class="trust">
               <span>毎週更新</span>
-              <span>掲載中 <strong id="event-count">82</strong>件</span>
+              <span id="event-count-label">掲載中 80件以上</span>
             </p>
             <h1>沖縄の勉強会も、<wbr>オンラインも、まとめて探せる。</h1>
           </div>
@@ -267,7 +267,7 @@
       <div class="footer-top">
         <div><strong class="footer-brand">SOMA</strong><p>理学療法士のための勉強会ナビ</p></div>
         <nav aria-label="フッターメニュー">
-          <a href="#about">SOMAとは</a><a href="#features">特徴</a><a href="#howto">使い方</a><a href="#operator">運営者</a><a href="#books">おすすめ本</a><a href="#contact">お問い合わせ</a>
+          <a href="#about">SOMAとは</a><a href="#features">特徴</a><a href="#howto">使い方</a><a href="#operator">運営者</a><a href="#books">おすすめ本</a><a href="#contact">お問い合わせ</a><a href="./privacy.html">プライバシーポリシー</a>
         </nav>
       </div>
       <p class="disclaimer">掲載内容の正確性には注意していますが、内容を保証するものではありません。日時・会場・参加費・申込期限は、必ず各主催者の公式ページでご確認ください。勉強会の名称・画像などの権利は、各主催者に帰属します。Amazonのアソシエイトとして、SOMAは適格販売により収入を得ています。</p>
@@ -280,10 +280,9 @@
     fetch("https://pt-seminar-calendar.apps.grok.bot/data/events.json")
       .then(function (res) { return res.ok ? res.json() : Promise.reject(); })
       .then(function (data) {
-        if (data && Array.isArray(data.events) && data.events.length) {
-          var el = document.getElementById("event-count");
-          if (el) el.textContent = String(data.events.length);
-        }
+        if (!data || !Array.isArray(data.events) || !data.events.length) return;
+        var label = document.getElementById("event-count-label");
+        if (label) label.textContent = "掲載中 " + data.events.length + "件";
       })
       .catch(function () {});
   </script>
