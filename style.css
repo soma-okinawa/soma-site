@@ -81,6 +81,17 @@ summary::after{content:"+";position:absolute;right:22px;top:50%;transform:transl
 details[open] summary::after{content:"−"}
 details p{padding:0 24px 22px;font-size:14px}
 .operator .overview{margin:0}
+.books{background:#fff;padding:80px 0}
+.books .heading{margin-bottom:36px}
+.pr-label{display:inline-block;margin-left:8px;padding:1px 7px;border:1px solid #c5d5e4;border-radius:3px;color:#1b365d;font-family:"Noto Sans JP","Noto Sans CJK JP",sans-serif;font-size:11px;font-weight:700;letter-spacing:.08em;line-height:1.6;vertical-align:middle}
+.book-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.book-card{display:flex;flex-direction:column;background:#f7fafc;border:1px solid #e1e9f0;border-radius:4px;padding:26px 24px 24px}
+.book-card h3{font-size:18px;margin-bottom:10px;line-height:1.55}
+.book-author{font-size:13px;color:#3c7199;line-height:1.7;margin-bottom:12px}
+.book-note{font-size:14px;line-height:1.9;color:#263445;margin-bottom:20px;flex:1}
+.book-card .button{align-self:flex-start;min-height:42px;padding:7px 18px;font-size:13px}
+.books-more{margin-top:28px;text-align:center}
+.books-disclosure{margin-top:14px;text-align:center;font-size:12px;color:#5b6b7c;line-height:1.8}
 .contact{padding:76px 0;background:#f4f8fc;border-top:1px solid #e3eaf1}
 .contact-inner{display:flex;justify-content:space-between;align-items:center;gap:36px}
 .contact .heading,.contact h2{margin-bottom:20px}
@@ -109,6 +120,7 @@ footer nav a{text-decoration:none}
  .features{gap:14px}
  .features article{padding:28px 20px}
  .fields{align-items:flex-start;flex-direction:column;gap:10px}
+ .book-grid{grid-template-columns:1fr;max-width:640px;margin:0 auto}
  .screen-grid{grid-template-columns:1fr;max-width:720px;margin:0 auto}
  .screen-mobile{max-width:280px;margin:0 auto;width:100%}
  .screen-mobile img{max-height:none}
@@ -148,6 +160,12 @@ footer nav a{text-decoration:none}
  .fields{margin-top:30px}
  .screens{margin-bottom:32px;text-align:left}
  .screens h3{font-size:19px}
+ .books{padding:56px 0}
+ .books .heading{margin-bottom:28px}
+ .book-card{padding:22px 20px}
+ .book-card h3{font-size:17px}
+ .book-card .button{width:100%}
+ .books-disclosure{text-align:left}
  .steps{gap:30px}
  .steps li{display:grid;grid-template-columns:72px 1fr;padding-top:22px}
  .step{padding-top:6px;margin:0;font-size:12px}
