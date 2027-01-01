@@ -57,7 +57,6 @@
           <div class="wrap">
             <p class="trust">
               <span>毎週更新</span>
-              <span id="event-count-label">掲載中 80件以上</span>
             </p>
             <h1>沖縄の勉強会も、<wbr>オンラインも、まとめて探せる。</h1>
           </div>
@@ -276,15 +275,5 @@
   </footer>
 
   <a class="mobile-open" href="https://pt-seminar-calendar.apps.grok.bot/">SOMAを開く</a>
-  <script>
-    fetch("https://pt-seminar-calendar.apps.grok.bot/data/events.json")
-      .then(function (res) { return res.ok ? res.json() : Promise.reject(); })
-      .then(function (data) {
-        if (!data || !Array.isArray(data.events) || !data.events.length) return;
-        var label = document.getElementById("event-count-label");
-        if (label) label.textContent = "掲載中 " + data.events.length + "件";
-      })
-      .catch(function () {});
-  </script>
 </body>
 </html>
